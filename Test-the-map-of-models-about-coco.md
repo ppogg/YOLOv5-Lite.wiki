@@ -8,8 +8,8 @@ key parameter about v5lite-e.pt:
     parser.add_argument('--iou-thres', type=float, default=0.50, help='IOU threshold for NMS')
     parser.add_argument('--task', default='val', help='train, val, test, speed or study')
 ```
-![](https://img-blog.csdnimg.cn/79d582305d48498d8c5eac1ef0cf6ce6.png)
-![](https://img-blog.csdnimg.cn/54fbb68ae81546d5a9565a0d229024df.png)
+![](https://img-blog.csdnimg.cn/355965e486144ef68005a11798c368cc.png)
+![](https://img-blog.csdnimg.cn/e3f4f9ef42714baabe909baf4237c5ed.png)
 
 key parameter about v5lite-s.pt:
 ```
