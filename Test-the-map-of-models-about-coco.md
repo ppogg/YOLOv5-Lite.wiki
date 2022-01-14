@@ -22,7 +22,7 @@ key parameter about v5lite-s.pt:
     parser.add_argument('--task', default='val', help='train, val, test, speed or study')
 ```
 ![](https://img-blog.csdnimg.cn/44a449d932614a35b85287a3892c7d54.png)
-![](https://img-blog.csdnimg.cn/b49095a9fc6b465f8ad512aaeeddaa01.png)
+![](https://img-blog.csdnimg.cn/527ecef374a8413ca7fe1a2d073bdc56.png)
 
 key parameter about v5lite-c.pt:
 ```
