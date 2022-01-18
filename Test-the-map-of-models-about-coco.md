@@ -34,8 +34,6 @@ key parameter about v5lite-c.pt:
     parser.add_argument('--iou-thres', type=float, default=0.50, help='IOU threshold for NMS')
     parser.add_argument('--task', default='val', help='train, val, test, speed or study')
 ```
-![](https://img-blog.csdnimg.cn/060353542e494415886dd70932995109.png)
-![](https://img-blog.csdnimg.cn/4802d42c4f9a4098bcbc9c2bd35632df.png)
 
 key parameter about v5lite-g.pt:
 ```
